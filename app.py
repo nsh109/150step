@@ -4,7 +4,7 @@ from database import init_db, get_all_memos, get_memo, create_memo, update_memo,
 
 app = Flask(__name__)
 
-# 日本語をエスケープしないように設定(ASCII文字のみを使用する設定になっている)
+# 日本語をエスケープしないように設定(ASCII文字のみを使用する設定になっているため)
 app.json.ensure_ascii = False
 
 # アプリ起動時にDBを初期化
@@ -96,4 +96,3 @@ def api_delete_memo(id):
 
 if __name__ == "__main__":
     app.run(debug=True)
-    
